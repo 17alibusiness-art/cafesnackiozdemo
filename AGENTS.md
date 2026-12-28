@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Business facts, links and menu data live in `src/lib/site.ts`; components read from it, never hard-code them. Why: one place to correct a phone, address, hours or menu item.
